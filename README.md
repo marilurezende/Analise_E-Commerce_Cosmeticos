@@ -15,3 +15,8 @@
 ## Projeto desenvolvido utilizando:
 * **Jupyter Lab**
 * **Python e Bibliotecas para analise de dados**
+__________________________________________________________________
+
+# Para Acessar:
+* **Faça o Download dos aquivos**
+* **Abra o jupyter lab, Google Colab ou VsCode (co extensões necessárias) para rodar** 
