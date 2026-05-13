@@ -19,4 +19,4 @@ __________________________________________________________________
 
 # Para Acessar:
 * **Faça o Download dos aquivos**
-* **Abra o jupyter lab, Google Colab ou VsCode (co extensões necessárias) para rodar** 
+* **Abra o jupyter lab, Google Colab ou VsCode (com extensões necessárias) para rodar** 
